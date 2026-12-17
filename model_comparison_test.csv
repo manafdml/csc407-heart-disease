@@ -1,0 +1,4 @@
+,Precision,Recall,F1-score,ROC-AUC,Accuracy,TP,Missed patients (FN),False alarms (FP),TN
+Logistic Regression,0.812,0.929,0.867,0.958,0.869,26,2,6,27
+Decision Tree,0.69,0.714,0.702,0.845,0.721,20,8,9,24
+Random Forest,0.839,0.929,0.881,0.953,0.885,26,2,5,28
